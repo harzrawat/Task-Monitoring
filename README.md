@@ -1,0 +1,1 @@
+## This is an end to end task management application designed for multi user multi department, providing role based features. Keeps track of the task and plays a significant role of manager software by timely notifying and comprehensive features
